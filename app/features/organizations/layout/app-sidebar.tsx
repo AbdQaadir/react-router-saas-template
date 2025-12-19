@@ -1,4 +1,5 @@
 import {
+  Briefcase,
   ChartNoAxesColumnIncreasingIcon,
   CircleHelpIcon,
   FolderIcon,
@@ -85,6 +86,13 @@ export function AppSidebar({
               icon: ChartNoAxesColumnIncreasingIcon,
               title: t("app.analytics"),
               url: href("/organizations/:organizationSlug/analytics", {
+                organizationSlug,
+              }),
+            },
+            {
+              icon: Briefcase,
+              title: t("app.jobs-and-clients"),
+              url: href("/organizations/:organizationSlug/jobs-and-clients", {
                 organizationSlug,
               }),
             },
