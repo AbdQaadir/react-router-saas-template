@@ -57,12 +57,17 @@ export default {
     breadcrumb: "Get Help",
     pageTitle: "Get Help",
   },
+  "jobs-and-clients": {
+    breadcrumb: "Jobs and Clients",
+    pageTitle: "Jobs and Clients",
+  },
   layout: {
     appSidebar: {
       nav: {
         app: {
           analytics: "Analytics",
           dashboard: "Dashboard",
+          "jobs-and-clients": "Jobs and Clients",
           projects: {
             active: "Active",
             all: "All",
