@@ -1,1 +1,7 @@
-bunx biome check --staged . && bun typecheck
+STAGED_FILES=$(git diff --name-only --cached)
+
+if echo "$STAGED_FILES" | grep -E '\.(ts|tsx|js|jsx)$' > /dev/null; then
+  bunx biome check --staged --write
+fi
+
+bunx tsc --noEmit
